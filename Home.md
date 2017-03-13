@@ -1,4 +1,4 @@
-Currently, the application is deployed on droplet in [Digital Ocean](https://www.digitalocean.com/) inside [Docker](https://www.docker.com/) containers managed by [Dokku](https://github.com/dokku/dokku).
+Currently, the application is deployed on a droplet in [Digital Ocean](https://www.digitalocean.com/) using [Docker](https://www.docker.com/) containers managed by [Dokku](https://github.com/dokku/dokku).
 
 Dokku provides a CLI interface to manage your own PaaS.
 
