@@ -1,5 +1,14 @@
 Welcome to the asyncvoter-slack-command wiki!
 
+# Authorizing someone to manage and deploy applications in dokku
+
+This can be done by registering an ssh public key in dokku by a sysadmin of the droplet in Digital Ocean. 
+
+`cat ~/.ssh/id_rsa.pub | ssh dokku@174.138.75.159 ssh-keys:add USER_NAME`
+
+See: 
+- http://dokku.viewdocs.io/dokku/deployment/user-management/
+
 # Deploying to production
 
 1. Clone the repo. `git clone git@github.com:AgileVentures/asyncvoter-slack-command.git`
