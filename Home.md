@@ -2,13 +2,13 @@ Currently, the application is deployed on a droplet in [Digital Ocean](https://w
 
 Dokku provides a CLI interface to manage your own PaaS.
 
-`ssh dokku@174.138.75.159`
+`ssh dokku@agileventures.tk`
 
 ## Authorizing users
 
 This can be done by [registering an ssh public key in dokku](http://dokku.viewdocs.io/dokku/deployment/user-management/) by a sysadmin of the droplet in Digital Ocean. 
 
-`cat ~/.ssh/id_rsa.pub | ssh dokku@174.138.75.159 ssh-keys:add USER_NAME`
+`cat ~/.ssh/id_rsa.pub | ssh dokku@agileventures.tk ssh-keys:add USER_NAME`
 
 ## Deploying to production
 
@@ -24,7 +24,7 @@ As in Heroku, it just needed to [`push` changes to a remote server](http://dokku
 
 ### 3. Add a remote server to deploy.
 
-`git remote add dokku dokku@174.138.75.159:asyncvoter`
+`git remote add dokku dokku@agileventures.tk:asyncvoter`
 
 ### 4. Deploy master branch to the remote server.
 
@@ -34,26 +34,26 @@ As in Heroku, it just needed to [`push` changes to a remote server](http://dokku
 
 ### 1. Create a new app using dokku CLI.
 
-`ssh dokku@174.138.75.159 apps:create <app>`
+`ssh dokku@agileventures.tk apps:create <app>`
 
 ### 2. Setting and linking services. (i.e. [dokku-redis](https://github.com/dokku/dokku-redis))
 
-`ssh dokku@174.138.75.159 redis:create <service>`
+`ssh dokku@agileventures.tk redis:create <service>`
 
-`ssh dokku@174.138.75.159 redis:link <service> <app>`
+`ssh dokku@agileventures.tk redis:link <service> <app>`
 
 ### 3. Generating SSL Certificates with [dokku-letsencrypt](https://github.com/dokku/dokku-letsencrypt)
 
-`ssh dokku@174.138.75.159 config:set --no-restart <app> DOKKU_LETSENCRYPT_EMAIL=<email>`
+`ssh dokku@agileventures.tk config:set --no-restart <app> DOKKU_LETSENCRYPT_EMAIL=<email>`
 
-`ssh dokku@174.138.75.159 letsencrypt <app>`
+`ssh dokku@agileventures.tk letsencrypt <app>`
 
 ### 4. Export environment variables
 
-`ssh dokku@174.138.75.159 config:set <app> TOKEN=1`
+`ssh dokku@agileventures.tk config:set <app> TOKEN=1`
 
 ### 5. Configure domain
 
 Manually register a new domain at www.dot.tk pointing to your droplet's IP and set it into dokku
 
-`ssh dokku@174.138.75.159 domains:set <app> <domain>`
+`ssh dokku@agileventures.tk domains:set <app> <domain>`
