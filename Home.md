@@ -2,6 +2,10 @@ Welcome to the asyncvoter-slack-command wiki!
 
 Currently, the application is deployed on droplet in Digital Ocean inside docker containers managed by Dokku.
 
+Dokku provides a CLI interface to manage your own PaaS like so
+
+`ssh dokku@174.138.75.159`
+
 # Authorizing someone to manage and deploy applications in dokku
 
 This can be done by registering an ssh public key in dokku by a sysadmin of the droplet in Digital Ocean. 
