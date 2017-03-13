@@ -27,6 +27,34 @@ As in [Heroku](https://www.heroku.com/), it just needed to `push` changes to a r
 See
 - http://dokku.viewdocs.io/dokku/deployment/application-deployment/
 
+# Setting up new apps
+
+### 1. Create a new app using dokku cli.
+
+`ssh dokku@174.138.75.159 apps:create <app>`
+
+### 2. Setting and linking services. (i.e. Redis)
+
+`ssh dokku@174.138.75.159 redis:create <service>`
+
+`ssh dokku@174.138.75.159 redis:link <service> <app>`
+
+### 3. Generating SSL Certificates
+
+`ssh dokku@174.138.75.159 config:set --no-restart <app> DOKKU_LETSENCRYPT_EMAIL=<email>`
+
+`ssh dokku@174.138.75.159 letsencrypt <app>`
+
+### 4. Export environment variables
+
+`ssh dokku@174.138.75.159 config:set <app> TOKEN=1`
+
+### 5. Configure domain
+
+Manually register a new domain at www.dot.tk pointing to your droplet's IP and set it into dokku
+
+`ssh dokku@174.138.75.159 domains:set <app> <domain>`
+
 # References
 
 - [Digital Ocean](https://www.digitalocean.com/)
