@@ -12,7 +12,7 @@ This can be done by [registering an ssh public key in dokku](http://dokku.viewdo
 
 ## Deploying to production
 
-As in Heroku, it just needed to [`push` changes to a remote server (http://dokku.viewdocs.io/dokku/deployment/application-deployment/).
+As in Heroku, it just needed to [`push` changes to a remote server](http://dokku.viewdocs.io/dokku/deployment/application-deployment/).
 
 ### 1. Clone the repo.
 
