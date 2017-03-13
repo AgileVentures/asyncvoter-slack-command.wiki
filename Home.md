@@ -18,6 +18,9 @@ See:
 3. Add a remote server to deploy. `git remote add dokku dokku@174.138.75.159:asyncvoter`
 4. Deploy master branch to the remote server. `git push dokku master`
 
+See
+- http://dokku.viewdocs.io/dokku/deployment/application-deployment/
+
 # References
 
 - [Digital Ocean](https://www.digitalocean.com/)
