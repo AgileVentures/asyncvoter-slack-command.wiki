@@ -13,6 +13,8 @@ See:
 
 # Deploying to production
 
+As in [Heroku](https://www.heroku.com/), it just needed to `push` changes to a remote server.
+
 1. Clone the repo. `git clone git@github.com:AgileVentures/asyncvoter-slack-command.git`
 2. Change directory. `cd asyncvoter-slack-command`
 3. Add a remote server to deploy. `git remote add dokku dokku@174.138.75.159:asyncvoter`
