@@ -2,13 +2,21 @@ Currently, the application is deployed on a droplet in [Digital Ocean](https://w
 
 Dokku provides a CLI interface to manage your own PaaS.
 
-`ssh dokku@agileventures.tk`
+`ssh dokku@agileventures.tk help`
 
 ## Authorizing users
 
 This can be done by [registering an ssh public key in dokku](http://dokku.viewdocs.io/dokku/deployment/user-management/) by a sysadmin of the droplet in Digital Ocean. 
 
-`cat ~/.ssh/id_rsa.pub | ssh dokku@agileventures.tk ssh-keys:add USER_NAME`
+`cat ~/.ssh/id_rsa.pub | ssh dokku@agileventures.tk ssh-keys:add <public key username>`
+
+Alternatively, if you only have `root` access
+
+`cat ~/.ssh/id_rsa.pub | ssh root@agileventures.tk dokku ssh-keys:add <public key username>`
+
+From now this user is authorized to run dokku commands using the registered public key
+
+`ssh dokku@agileventures.tk help`
 
 ## Deploying to production
 
@@ -18,7 +26,7 @@ As in Heroku, it just needed to [`push` changes to a remote server](http://dokku
 
 `git clone git@github.com:AgileVentures/asyncvoter-slack-command.git`
 
-### 2. Change directory.
+### 2. Change directory.
 
 `cd asyncvoter-slack-command`
 
@@ -26,7 +34,7 @@ As in Heroku, it just needed to [`push` changes to a remote server](http://dokku
 
 `git remote add dokku dokku@agileventures.tk:asyncvoter`
 
-### 4. Deploy master branch to the remote server.
+### 4. Deploy master branch to the remote server.
 
 `git push dokku master`
 
@@ -52,7 +60,7 @@ As in Heroku, it just needed to [`push` changes to a remote server](http://dokku
 
 `ssh dokku@agileventures.tk config:set <app> TOKEN=1`
 
-### 5. Configure domain
+### 5. Configure domain
 
 Manually register a new domain at www.dot.tk pointing to your droplet's IP and set it into dokku
 
