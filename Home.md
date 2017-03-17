@@ -58,7 +58,7 @@ As in Heroku, it just needed to [`push` changes to a remote server](http://dokku
 
 ### 4. Export environment variables
 
-`ssh dokku@agileventures.tk config:set <app> TOKEN=1`
+`ssh dokku@agileventures.tk config:set <app> KEY1=VALUE2 KEY2=VALUE2`
 
 ### 5. Configure domain
 
