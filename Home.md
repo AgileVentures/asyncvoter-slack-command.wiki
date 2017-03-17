@@ -56,7 +56,7 @@ As in Heroku, it just needed to [`push` changes to a remote server](http://dokku
 
 `ssh dokku@agileventures.tk letsencrypt <app>`
 
-### 4. Export environment variables
+### 4. Export environment variables (Usually in a `.env` file)
 
 `ssh dokku@agileventures.tk config:set <app> KEY1=VALUE2 KEY2=VALUE2`
 
