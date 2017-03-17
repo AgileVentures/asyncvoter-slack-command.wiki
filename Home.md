@@ -60,7 +60,7 @@ As in Heroku, it just needed to [`push` changes to a remote server](http://dokku
 
 `ssh dokku@agileventures.tk config:set <app> KEY1=VALUE2 KEY2=VALUE2`
 
-### 5. Configure domain
+### 5. Configure domain (Optional)
 
 Manually register a new domain at www.dot.tk pointing to your droplet's IP and set it into dokku
 
