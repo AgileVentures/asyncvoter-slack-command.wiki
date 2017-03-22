@@ -60,6 +60,29 @@ As in Heroku, it just needed to [`push` changes to a remote server](http://dokku
 
 `ssh dokku@agileventures.tk config:set <app> KEY1=VALUE2 KEY2=VALUE2`
 
+See [env example](https://github.com/AgileVentures/asyncvoter-slack-command/blob/master/.env.example) but it will likely include:
+
+```
+CLIENT_ID='1234'
+CLIENT_SECRET='1234'
+VALIDATION_TOKEN='1234'
+REDIS_URL='redis://localhost:6379'
+```
+
+You can get the correct REDIS_URL with the following command:
+
+```
+ssh dokku@agileventures.tk redis:info <redis-name>
+```
+
+In the info there should be a Dns key that has a value in the redis URL format.
+
+The CLIENT_ID, CLIENT_SECRET and VALIDATION_TOKEN come from a Slack app that has command integration.  Go to manage your Slack apps at a URL like this one: https://api.slack.com/apps and in your App Credentials section you will see something like the following:
+
+![finding keys from slack app interface](https://www.dropbox.com/s/2wukghtnkhsb8ln/slack-app-credentials.png?dl=1)
+
+
+
 ### 5. Configure domain (Optional)
 
 Manually register a new domain at www.dot.tk pointing to your droplet's IP and set it into dokku
