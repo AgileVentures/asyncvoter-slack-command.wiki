@@ -88,3 +88,14 @@ The CLIENT_ID, CLIENT_SECRET and VALIDATION_TOKEN come from a Slack app that has
 Manually register a new domain at www.dot.tk pointing to your droplet's IP and set it into dokku
 
 `ssh dokku@agileventures.tk domains:set <app> <domain>`
+
+
+-----
+
+Setting up a new Slack APP (under construction)
+
+1. create app
+
+2. add a slash command:
+
+![](https://www.dropbox.com/s/ucv0n6f9lxm89v5/Screenshot%202017-03-22%2018.42.20.png?dl=1)
