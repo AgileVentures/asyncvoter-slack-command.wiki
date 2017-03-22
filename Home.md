@@ -77,7 +77,7 @@ ssh dokku@agileventures.tk redis:info <redis-name>
 
 In the info there should be a Dns key that has a value in the redis URL format.
 
-The CLIENT_ID, CLIENT_SECRET and VALIDATION_TOKEN come from a Slack app that has command integration.  Go to manage your Slack apps at a URL like this one: https://api.slack.com/apps and in your App Credentials section you will see something like the following:
+The CLIENT_ID, CLIENT_SECRET and VALIDATION_TOKEN come from a Slack app that has a "slash command" integration.  Go to manage your Slack apps at a URL like this one: https://api.slack.com/apps and in your App Credentials section you will see something like the following:
 
 ![finding keys from slack app interface](https://www.dropbox.com/s/2wukghtnkhsb8ln/slack-app-credentials.png?dl=1)
 
