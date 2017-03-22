@@ -99,3 +99,9 @@ Setting up a new Slack APP (under construction)
 2. add a slash command:
 
 ![](https://www.dropbox.com/s/ucv0n6f9lxm89v5/Screenshot%202017-03-22%2018.42.20.png?dl=1)
+
+3. configure OAuth
+
+4. configure interactive messaging
+
+5.  ???
