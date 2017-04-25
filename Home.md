@@ -19,9 +19,11 @@ From now this user is authorized to run dokku commands using the registered publ
 `ssh dokku@agileventures.tk help`
 
 
-TODO - add commands for adding users to azure
+#### commands for adding users to azure
 
-(arreche provided in slack)
+`cat ~/Downloads/id_rsa.pub | ssh agileventures@agileventures.eastus.cloudapp.azure.com sudo dokku ssh-keys:add raphael`
+
+See http://dokku.viewdocs.io/dokku/deployment/user-management/
 
 ## Deploying to production
 
