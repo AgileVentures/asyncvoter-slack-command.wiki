@@ -18,6 +18,11 @@ From now this user is authorized to run dokku commands using the registered publ
 
 `ssh dokku@agileventures.tk help`
 
+
+TODO - add commands for adding users to azure
+
+(arreche provided in slack)
+
 ## Deploying to production
 
 As in Heroku, it just needed to [`push` changes to a remote server](http://dokku.viewdocs.io/dokku/deployment/application-deployment/).
