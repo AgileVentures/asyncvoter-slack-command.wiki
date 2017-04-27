@@ -118,3 +118,4 @@ Setting up a new Slack APP (under construction)
 ### Azure issues
 
 * absence of SSL?
+* we're now trying on this  http://asyncvoter-staging.agileventures.org/
