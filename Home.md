@@ -109,6 +109,12 @@ Setting up a new Slack APP (under construction)
 
 3. configure OAuth
 
+![](https://www.dropbox.com/s/ib5xallebn5muu3/Screenshot%202017-04-27%2016.32.28.png?dl=1)
+
 4. configure interactive messaging
 
 5.  ???
+
+### Azure issues
+
+* absence of SSL?
