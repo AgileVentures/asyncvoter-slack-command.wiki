@@ -117,9 +117,10 @@ Setting up a new Slack APP (under construction)
 
 ![](https://www.dropbox.com/s/jygjwhlli2e3unc/Screenshot%202017-05-03%2016.55.53.png?dl=1)
 
-5.  ???
+5.  Then install the app in your slack team by navigating to the URL for the app and clicking install
 
 ### Azure issues
 
-* absence of SSL?
-* we're now trying on this  http://asyncvoter-staging.agileventures.org/
+* Wouldn't work until we had set up SSL and our own subdomain
+* Now working at https://asyncvoter-staging.agileventures.org/
+* Main block to us was probably failing to update the URL in the basic commands section of the Slack - you have to navigate down several levels to find it ...
