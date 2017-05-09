@@ -96,6 +96,7 @@ Manually register a new domain at www.dot.tk pointing to your droplet's IP and s
 
 `ssh dokku@agileventures.tk domains:set <app> <domain>`
 
+Related docs: http://dokku.viewdocs.io/dokku/configuration/domains/
 
 -----
 
