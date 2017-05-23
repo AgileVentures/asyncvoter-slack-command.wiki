@@ -100,7 +100,7 @@ Related docs: http://dokku.viewdocs.io/dokku/configuration/domains/
 
 -----
 
-Setting up a new Slack APP (under construction)
+## Setting up a new Slack APP
 
 1. create app
 
