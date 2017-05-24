@@ -134,6 +134,11 @@ And similarly for the production server:
 * Slash commands: https://production.asyncvoter.agileventures.org/commands
 * OAuth & Permissions: https://production.asyncvoter.agileventures.org/oauth
 
+## References
+
+https://github.com/AgileVentures/asyncvoter-slack-command/wiki#3-generating-ssl-certificates-with-dokku-letsencrypt
+
+https://github.com/AgileVentures/asyncvoter-slack-command/wiki#5-configure-domain-optional
 
 ### Azure issues
 
