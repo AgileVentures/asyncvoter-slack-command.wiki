@@ -136,9 +136,7 @@ And similarly for the production server:
 
 ## References
 
-https://github.com/AgileVentures/asyncvoter-slack-command/wiki#3-generating-ssl-certificates-with-dokku-letsencrypt
-
-https://github.com/AgileVentures/asyncvoter-slack-command/wiki#5-configure-domain-optional
+See links above marked 'Related docs:'
 
 ### Azure issues
 
