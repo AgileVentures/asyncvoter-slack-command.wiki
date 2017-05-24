@@ -120,6 +120,21 @@ Related docs: http://dokku.viewdocs.io/dokku/configuration/domains/
 
 5.  Then install the app in your slack team by navigating to the URL for the app and clicking install
 
+## Summary
+
+Configuration of the Slack slash command is somewhat unDRY.  There are three "Feature" settings on the Slack app that must match for things to work.  Here's the set up for our staging server
+
+* Interactive messages: https://staging.asyncvoter.agileventures.org/actions
+* Slash commands: https://staging.asyncvoter.agileventures.org/commands
+* OAuth & Permissions: https://staging.asyncvoter.agileventures.org/oauth
+
+And similarly for the production server:
+
+* Interactive messages: https://production.asyncvoter.agileventures.org/actions
+* Slash commands: https://production.asyncvoter.agileventures.org/commands
+* OAuth & Permissions: https://production.asyncvoter.agileventures.org/oauth
+
+
 ### Azure issues
 
 * Wouldn't work until we had set up SSL and our own subdomain
