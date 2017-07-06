@@ -1,10 +1,11 @@
 We have been able to run the application both on on a droplet in [Digital Ocean](https://www.digitalocean.com/) using [Docker](https://www.docker.com/) containers managed by [Dokku](https://github.com/dokku/dokku), and similarly on Azure.
 
++------------------+-------------------+
 | azure-production  |   dokku@agileventures.eastus.cloudapp.azure.com:asyncvoter-production| 
 | azure-staging   |  dokku@agileventures.eastus.cloudapp.azure.com:asyncvoter-staging| 
 | digital-ocean-production  |   dokku@agileventures.tk:asyncvoter| 
 | digital-ocean-staging  |   dokku@agileventures.tk:asyncvoter-staging| 
-
++------------------+-------------------+
 
 Dokku provides a CLI interface to manage your own PaaS.
 
