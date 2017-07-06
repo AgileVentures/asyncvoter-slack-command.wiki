@@ -1,10 +1,16 @@
-Currently, the application is deployed on a droplet in [Digital Ocean](https://www.digitalocean.com/) using [Docker](https://www.docker.com/) containers managed by [Dokku](https://github.com/dokku/dokku).
+We have been able to run the application both on on a droplet in [Digital Ocean](https://www.digitalocean.com/) using [Docker](https://www.docker.com/) containers managed by [Dokku](https://github.com/dokku/dokku), and similarly on Azure.
+
+| azure-production  |   dokku@agileventures.eastus.cloudapp.azure.com:asyncvoter-production| 
+| azure-staging   |  dokku@agileventures.eastus.cloudapp.azure.com:asyncvoter-staging| 
+| digital-ocean-production  |   dokku@agileventures.tk:asyncvoter| 
+| digital-ocean-staging  |   dokku@agileventures.tk:asyncvoter-staging| 
+
 
 Dokku provides a CLI interface to manage your own PaaS.
 
-`ssh dokku@agileventures.tk help`
+`ssh dokku@agileventures.eastus.cloudapp.azure.com help`
 
-## Authorizing users
+## Authorizing users (Digital Ocean)
 
 This can be done by [registering an ssh public key in dokku](http://dokku.viewdocs.io/dokku/deployment/user-management/) by a sysadmin of the droplet in Digital Ocean. 
 
@@ -19,13 +25,13 @@ From now this user is authorized to run dokku commands using the registered publ
 `ssh dokku@agileventures.tk help`
 
 
-#### commands for adding users to azure
+#### Authorizing Users (Azure)
 
 `cat ~/Downloads/id_rsa.pub | ssh agileventures@agileventures.eastus.cloudapp.azure.com sudo dokku ssh-keys:add raphael`
 
 See http://dokku.viewdocs.io/dokku/deployment/user-management/
 
-## Deploying to production
+## Deploying to the Cloud
 
 As in Heroku, it just needed to [`push` changes to a remote server](http://dokku.viewdocs.io/dokku/deployment/application-deployment/).
 
@@ -39,33 +45,33 @@ As in Heroku, it just needed to [`push` changes to a remote server](http://dokku
 
 ### 3. Add a remote server to deploy.
 
-`git remote add dokku dokku@agileventures.tk:asyncvoter`
+`git remote add azure-staging dokku@agileventures.eastus.cloudapp.azure.com:asyncvoter-staging`
 
-### 4. Deploy master branch to the remote server.
+### 4. Deploy staging branch to the remote server.
 
-`git push dokku master`
+`git push azure-staging staging:master`
 
 ## Setting up new apps
 
 ### 1. Create a new app using dokku CLI.
 
-`ssh dokku@agileventures.tk apps:create <app>`
+`ssh dokku@agileventures.eastus.cloudapp.azure.com apps:create <app>`
 
 ### 2. Setting and linking services. (i.e. [dokku-redis](https://github.com/dokku/dokku-redis))
 
-`ssh dokku@agileventures.tk redis:create <service>`
+`ssh dokku@agileventures.eastus.cloudapp.azure.com redis:create <service>`
 
-`ssh dokku@agileventures.tk redis:link <service> <app>`
+`ssh dokku@agileventures.eastus.cloudapp.azure.com redis:link <service> <app>`
 
 ### 3. Generating SSL Certificates with [dokku-letsencrypt](https://github.com/dokku/dokku-letsencrypt)
 
-`ssh dokku@agileventures.tk config:set --no-restart <app> DOKKU_LETSENCRYPT_EMAIL=<email>`
+`ssh dokku@agileventures.eastus.cloudapp.azure.com config:set --no-restart <app> DOKKU_LETSENCRYPT_EMAIL=<email>`
 
-`ssh dokku@agileventures.tk letsencrypt <app>`
+`ssh dokku@agileventures.eastus.cloudapp.azure.com letsencrypt <app>`
 
 ### 4. Export environment variables (Usually in a `.env` file)
 
-`ssh dokku@agileventures.tk config:set <app> KEY1=VALUE2 KEY2=VALUE2`
+`ssh dokku@agileventures.eastus.cloudapp.azure.com config:set <app> KEY1=VALUE2 KEY2=VALUE2`
 
 See [env example](https://github.com/AgileVentures/asyncvoter-slack-command/blob/master/.env.example) but it will likely include:
 
@@ -79,7 +85,7 @@ REDIS_URL='redis://localhost:6379'
 You can get the correct REDIS_URL with the following command:
 
 ```
-ssh dokku@agileventures.tk redis:info <redis-name>
+ssh dokku@agileventures.eastus.cloudapp.azure.com redis:info <redis-name>
 ```
 
 In the info there should be a Dns key that has a value in the redis URL format.
@@ -92,9 +98,9 @@ The CLIENT_ID, CLIENT_SECRET and VALIDATION_TOKEN come from a Slack app that has
 
 ### 5. Configure domain (Optional)
 
-Manually register a new domain at www.dot.tk pointing to your droplet's IP and set it into dokku
+Manually register a new domain pointing to your  IP and set it into dokku
 
-`ssh dokku@agileventures.tk domains:set <app> <domain>`
+`ssh dokku@agileventures.eastus.cloudapp.azure.com domains:set <app> <domain>`
 
 Related docs: http://dokku.viewdocs.io/dokku/configuration/domains/
 
