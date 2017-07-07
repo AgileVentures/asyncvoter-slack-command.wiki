@@ -28,7 +28,7 @@ From now this user is authorized to run dokku commands using the registered publ
 
 #### Authorizing Users (Azure)
 
-`cat ~/Downloads/id_rsa.pub | ssh agileventures@agileventures.eastus.cloudapp.azure.com sudo dokku ssh-keys:add raphael`
+`cat ~/Downloads/id_rsa.pub | ssh agileventures@agileventures.eastus.cloudapp.azure.com sudo dokku ssh-keys:add <public key username>`
 
 See http://dokku.viewdocs.io/dokku/deployment/user-management/
 
