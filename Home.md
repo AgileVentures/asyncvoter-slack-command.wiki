@@ -111,19 +111,19 @@ Related docs: http://dokku.viewdocs.io/dokku/configuration/domains/
 
 1. create app
 
-![](https://www.dropbox.com/s/2rtm9571ebcr1c9/Screenshot%202017-05-03%2016.51.43.png?dl=1)
+![](https://dl.dropbox.com/s/2rtm9571ebcr1c9/Screenshot%202017-05-03%2016.51.43.png?dl=1)
 
 2. add a slash command:
 
-![](https://www.dropbox.com/s/ucv0n6f9lxm89v5/Screenshot%202017-03-22%2018.42.20.png?dl=1)
+![](https://dl.dropbox.com/s/ucv0n6f9lxm89v5/Screenshot%202017-03-22%2018.42.20.png?dl=1)
 
 3. configure OAuth
 
-![](https://www.dropbox.com/s/ib5xallebn5muu3/Screenshot%202017-04-27%2016.32.28.png?dl=1)
+![](https://dl.dropbox.com/s/ib5xallebn5muu3/Screenshot%202017-04-27%2016.32.28.png?dl=1)
 
 4. configure interactive messaging
 
-![](https://www.dropbox.com/s/jygjwhlli2e3unc/Screenshot%202017-05-03%2016.55.53.png?dl=1)
+![](https://dl.dropbox.com/s/jygjwhlli2e3unc/Screenshot%202017-05-03%2016.55.53.png?dl=1)
 
 5.  Then install the app in your slack team by navigating to the URL for the app and clicking install
 
